@@ -1,0 +1,12 @@
+name = "uktt-travel-api"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+APP_ORIGIN = "*"
+SESSION_TTL_HOURS = "24"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "uktt-crm"
+database_id = "7c851eb3-0ad1-4019-91d5-029e7024e290"
